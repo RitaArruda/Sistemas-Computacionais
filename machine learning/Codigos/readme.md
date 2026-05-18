@@ -1,0 +1,4 @@
+# Observações
+
+- Cada integrante do grupo fez alguns scripts. Tivemos alguns problemas de compatibilidade, visto que para um dos integrantes alguns erros eram gerados com arquivos com o carctere "-". Por conta disso e de possíveis outros problemas de compatibilidade é possível  que ocorram alguns problemas na execução dos arquivos, sendo eles simples com uma correção fácil, exemplo: trocar o nome do arquivo e colocar "_" no lugar de "-" e vice-versa.
+- Muitas das configurações (quase todas) foram feitas trocando-se os valores dos hiperparâmetros dentro do próprio arquivo ou comentando ou descomentando seções responsáveis por exclusões de variáveis ou algum outro tipo de manipulação. Por conta disso não há um arquivo responsável por cada tipo de teste do arquivo de investigação.
